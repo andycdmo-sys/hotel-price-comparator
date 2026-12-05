@@ -1,9 +1,9 @@
 {
   "user_id": "Kevin",
   "title": "Kevin 的飯店比價看板",
-  "subtitle": "條件：5 成人 ｜ 幣別：TWD 含稅 ｜ 最後更新：2026-12-05 08:06:49",
-  "updated_at": "2026-12-05 08:06:49",
-  "cards_html": "<section class=\"hotel-card\"><div class=\"date-pill\">2027-01-15 ～ 2027-01-17</div><h2 class=\"hotel-name\">淺草東武飯店</h2><div class=\"plans-grid\"><div class=\"plan-box\" data-target-key=\"淺草東武飯店||不限早餐（最低價）\" data-current-price=\"32080\"><div class=\"plan-title\">不限早餐（最低價）</div><div class=\"winner-row\"><span class=\"winner-plat\">🏆 Booking.com 最低</span></div><div class=\"price-main\">TWD 32,080</div><div class=\"room-sub\">雙人間A + 凱蒂貓客房－現代和風－（四人房） (2間組合)</div><div class=\"meta-sub\">歷史最低：TWD 26,718 <span class=\"badge\">比最低高 TWD 5,362</span></div><div class=\"ota-list\"><div class=\"ota-row is-best\" data-plat=\"booking\" data-price=\"32080\" data-currency=\"TWD\" data-room=\"雙人間A + 凱蒂貓客房－現代和風－（四人房） (2間組合)\" data-rank=\"0\"><span class=\"ota-name\">Booking.com</span><span class=\"ota-price\">TWD 32,080</span><a class=\"ota-link\" href=\"https://www.booking.com/hotel/jp/asakusa-tobu.zh-tw.html?checkin=2027-01-15&amp;checkout=2027-01-17&amp;group_adults=5&amp;no_rooms=2&amp;group_children=0&amp;selected_currency=TWD&amp;lang=zh-tw\" target=\"_blank\" rel=\"noopener\">前往</a></div><div class=\"ota-row\" data-plat=\"agoda\" data-price=\"32144\" data-currency=\"TWD\" data-room=\"電梯旁雙床房A（無景觀）\" data-rank=\"1\"><span class=\"ota-name\">Agoda</span><span class=\"ota-price\">TWD 32,144</span><a class=\"ota-link\" href=\"https://www.agoda.com/zh-tw/asakusa-tobu-hotel/hotel/tokyo-jp.html?checkIn=2027-01-15&amp;los=2&amp;rooms=3&amp;adults=5&amp;children=0&amp;currencyCode=TWD\" target=\"_blank\" rel=\"noopener\">前往</a></div><div class=\"ota-row\" data-plat=\"trip\" data-price=\"41275\" data-currency=\"TWD\" data-room=\"雙床房B\" data-rank=\"2\"><span class=\"ota-name\">Trip.com (TW站)</span><span class=\"ota-price\">TWD 41,275</span><a class=\"ota-link\" href=\"https://tw.trip.com/hotels/list?flexType=1&amp;districtId=0&amp;searchWord=%E6%B7%BA%E8%8D%89%E6%9D%B1%E6%AD%A6&amp;searchType=H&amp;optionId=57099041&amp;searchValue=31%7C57099041*31*57099041&amp;checkin=2027-01-15&amp;checkout=2027-01-17&amp;crn=2&amp;adult=5&amp;children=0&amp;curr=TWD&amp;locale=zh-TW\" target=\"_blank\" rel=\"noopener\">前往</a></div></div><div class=\"target-row\"><span class=\"target-label\">🎯 目標價</span><input type=\"number\" class=\"target-input\" min=\"0\" step=\"1\" placeholder=\"未設定\" value=\"27980\"><button type=\"button\" class=\"target-save-btn\">💾 同步</button><span class=\"target-status\"></span></div></div><div class=\"plan-box\" data-target-key=\"淺草東武飯店||含早餐方案\" data-current-price=\"35366\"><div class=\"plan-title\">含早餐方案</div><div class=\"winner-row\"><span class=\"winner-plat\">🏆 Booking.com 最低</span></div><div class=\"price-main\">TWD 35,366</div><div class=\"room-sub\">雙人間A + 凱蒂貓客房－現代和風－（四人房） (2間組合)</div><div class=\"meta-sub\">歷史最低：TWD 30,388 <span class=\"badge\">比最低高 TWD 4,978</span></div><div class=\"ota-list\"><div class=\"ota-row is-best\" data-plat=\"booking\" data-price=\"35366\" data-currency=\"TWD\" data-room=\"雙人間A + 凱蒂貓客房－現代和風－（四人房） (2間組合)\" data-rank=\"0\"><span class=\"ota-name\">Booking.com</span><span class=\"ota-price\">TWD 35,366</span><a class=\"ota-link\" href=\"https://www.booking.com/hotel/jp/asakusa-tobu.zh-tw.html?checkin=2027-01-15&amp;checkout=2027-01-17&amp;group_adults=5&amp;no_rooms=2&amp;group_children=0&amp;selected_currency=TWD&amp;lang=zh-tw\" target=\"_blank\" rel=\"noopener\">前往</a></div><div class=\"ota-row\" data-plat=\"agoda\" data-price=\"35539\" data-currency=\"TWD\" data-room=\"電梯旁雙床房A（無景觀）\" data-rank=\"1\"><span class=\"ota-name\">Agoda</span><span class=\"ota-price\">TWD 35,539</span><a class=\"ota-link\" href=\"https://www.agoda.com/zh-tw/asakusa-tobu-hotel/hotel/tokyo-jp.html?checkIn=2027-01-15&amp;los=2&amp;rooms=3&amp;adults=5&amp;children=0&amp;currencyCode=TWD\" target=\"_blank\" rel=\"noopener\">前往</a></div><div class=\"ota-row\" data-plat=\"trip\" data-price=\"44651\" data-currency=\"TWD\" data-room=\"無障礙雙人房\" data-rank=\"2\"><span class=\"ota-name\">Trip.com (TW站)</span><span class=\"ota-price\">TWD 44,651</span><a class=\"ota-link\" href=\"https://tw.trip.com/hotels/list?flexType=1&amp;districtId=0&amp;searchWord=%E6%B7%BA%E8%8D%89%E6%9D%B1%E6%AD%A6&amp;searchType=H&amp;optionId=57099041&amp;searchValue=31%7C57099041*31*57099041&amp;checkin=2027-01-15&amp;checkout=2027-01-17&amp;crn=2&amp;adult=5&amp;children=0&amp;listFilters=5~1*5*1&amp;curr=TWD&amp;locale=zh-TW\" target=\"_blank\" rel=\"noopener\">前往</a></div></div><div class=\"target-row\"><span class=\"target-label\">🎯 目標價</span><input type=\"number\" class=\"target-input\" min=\"0\" step=\"1\" placeholder=\"未設定\" value=\"30000\"><button type=\"button\" class=\"target-save-btn\">💾 同步</button><span class=\"target-status\"></span></div></div></div></section><section class=\"hotel-card\"><div class=\"date-pill\">2027-01-17 ～ 2027-01-19</div><h2 class=\"hotel-name\">東京黎凡特東武酒店</h2><div class=\"plans-grid\"><div class=\"plan-box\" data-target-key=\"東京黎凡特東武酒店||不限早餐（最低價）\" data-current-price=\"18976\"><div class=\"plan-title\">不限早餐（最低價）</div><div class=\"winner-row\"><span class=\"winner-plat\">🏆 Agoda 最低</span></div><div class=\"price-main\">TWD 18,976</div><div class=\"room-sub\">標準房(兩床) - 禁菸</div><div class=\"meta-sub\">歷史最低：TWD 17,198 <span class=\"badge\">比最低高 TWD 1,778</span></div><div class=\"ota-list\"><div class=\"ota-row is-best\" data-plat=\"agoda\" data-price=\"18976\" data-currency=\"TWD\" data-room=\"標準房(兩床) - 禁菸\" data-rank=\"0\"><span class=\"ota-name\">Agoda</span><span class=\"ota-price\">TWD 18,976</span><a class=\"ota-link\" href=\"https://www.agoda.com/zh-tw/tobu-hotel-levant-tokyo/hotel/tokyo-jp.html?checkIn=2027-01-17&amp;los=2&amp;rooms=2&amp;adults=5&amp;children=0&amp;currencyCode=TWD\" target=\"_blank\" rel=\"noopener\">前往</a></div><div class=\"ota-row\" data-plat=\"booking\" data-price=\"31663\" data-currency=\"TWD\" data-room=\"Quadruple Room - Non-Smoking - No Tower View + Economy Twin Room - Non-Smoking - No Tower View (3+2 組合)\" data-rank=\"1\"><span class=\"ota-name\">Booking.com</span><span class=\"ota-price\">TWD 31,663</span><a class=\"ota-link\" href=\"https://www.booking.com/hotel/jp/tobu-levant-tokyo.zh-tw.html?checkin=2027-01-17&amp;checkout=2027-01-19&amp;group_adults=5&amp;no_rooms=2&amp;group_children=0&amp;selected_currency=TWD&amp;lang=zh-tw\" target=\"_blank\" rel=\"noopener\">前往</a></div><div class=\"ota-row\" data-plat=\"trip\" data-price=\"35406\" data-currency=\"TWD\" data-room=\"休閒雙床房（無天空樹景）\" data-rank=\"2\"><span class=\"ota-name\">Trip.com (TW站)</span><span class=\"ota-price\">TWD 35,406</span><a class=\"ota-link\" href=\"https://tw.trip.com/hotels/list?flexType=1&amp;districtId=0&amp;searchWord=%E6%9D%B1%E4%BA%AC%E9%BB%8E%E5%87%A1%E7%89%B9%E6%9D%B1%E6%AD%A6&amp;searchType=H&amp;optionId=686270&amp;searchValue=31%7C686270*31*686270&amp;checkin=2027-01-17&amp;checkout=2027-01-19&amp;crn=2&amp;adult=5&amp;children=0&amp;curr=TWD&amp;locale=zh-TW\" target=\"_blank\" rel=\"noopener\">前往</a></div></div><div class=\"target-row\"><span class=\"target-label\">🎯 目標價</span><input type=\"number\" class=\"target-input\" min=\"0\" step=\"1\" placeholder=\"未設定\" value=\"22156\"><button type=\"button\" class=\"target-save-btn\">💾 同步</button><span class=\"target-status\"></span></div></div><div class=\"plan-box\" data-target-key=\"東京黎凡特東武酒店||含早餐方案\" data-current-price=\"23273\"><div class=\"plan-title\">含早餐方案</div><div class=\"winner-row\"><span class=\"winner-plat\">🏆 Agoda 最低</span></div><div class=\"price-main\">TWD 23,273</div><div class=\"room-sub\">標準房(兩床) - 禁菸</div><div class=\"meta-sub\">歷史最低：TWD 23,273 <span class=\"badge low\">★ 目前即歷史最低</span></div><div class=\"ota-list\"><div class=\"ota-row is-best\" data-plat=\"agoda\" data-price=\"23273\" data-currency=\"TWD\" data-room=\"標準房(兩床) - 禁菸\" data-rank=\"0\"><span class=\"ota-name\">Agoda</span><span class=\"ota-price\">TWD 23,273</span><a class=\"ota-link\" href=\"https://www.agoda.com/zh-tw/tobu-hotel-levant-tokyo/hotel/tokyo-jp.html?checkIn=2027-01-17&amp;los=2&amp;rooms=2&amp;adults=5&amp;children=0&amp;currencyCode=TWD\" target=\"_blank\" rel=\"noopener\">前往</a></div><div class=\"ota-row\" data-plat=\"booking\" data-price=\"35899\" data-currency=\"TWD\" data-room=\"Quadruple Room - Non-Smoking - No Tower View + Economy Twin Room - Non-Smoking - No Tower View (3+2 組合)\" data-rank=\"1\"><span class=\"ota-name\">Booking.com</span><span class=\"ota-price\">TWD 35,899</span><a class=\"ota-link\" href=\"https://www.booking.com/hotel/jp/tobu-levant-tokyo.zh-tw.html?checkin=2027-01-17&amp;checkout=2027-01-19&amp;group_adults=5&amp;no_rooms=2&amp;group_children=0&amp;selected_currency=TWD&amp;lang=zh-tw\" target=\"_blank\" rel=\"noopener\">前往</a></div><div class=\"ota-row\" data-plat=\"trip\" data-price=\"39912\" data-currency=\"TWD\" data-room=\"休閒雙床房（無天空樹景）\" data-rank=\"2\"><span class=\"ota-name\">Trip.com (TW站)</span><span class=\"ota-price\">TWD 39,912</span><a class=\"ota-link\" href=\"https://tw.trip.com/hotels/list?flexType=1&amp;districtId=0&amp;searchWord=%E6%9D%B1%E4%BA%AC%E9%BB%8E%E5%87%A1%E7%89%B9%E6%9D%B1%E6%AD%A6&amp;searchType=H&amp;optionId=686270&amp;searchValue=31%7C686270*31*686270&amp;checkin=2027-01-17&amp;checkout=2027-01-19&amp;crn=2&amp;adult=5&amp;children=0&amp;listFilters=5~1*5*1&amp;curr=TWD&amp;locale=zh-TW\" target=\"_blank\" rel=\"noopener\">前往</a></div></div><div class=\"target-row\"><span class=\"target-label\">🎯 目標價</span><input type=\"number\" class=\"target-input\" min=\"0\" step=\"1\" placeholder=\"未設定\" value=\"24000\"><button type=\"button\" class=\"target-save-btn\">💾 同步</button><span class=\"target-status\"></span></div></div></div></section>",
+  "subtitle": "條件：5 成人 ｜ 幣別：TWD 含稅 ｜ 最後更新：2026-12-05 20:06:32",
+  "updated_at": "2026-12-05 20:06:32",
+  "cards_html": "<section class=\"hotel-card\"><div class=\"date-pill\">2027-01-15 ～ 2027-01-17</div><h2 class=\"hotel-name\">淺草東武飯店</h2><div class=\"plans-grid\"><div class=\"plan-box\" data-target-key=\"淺草東武飯店||不限早餐（最低價）\" data-current-price=\"32080\"><div class=\"plan-title\">不限早餐（最低價）</div><div class=\"winner-row\"><span class=\"winner-plat\">🏆 Booking.com 最低</span></div><div class=\"price-main\">TWD 32,080</div><div class=\"room-sub\">雙人間A + 凱蒂貓客房－現代和風－（四人房） (2間組合)</div><div class=\"meta-sub\">歷史最低：TWD 26,718 <span class=\"badge\">比最低高 TWD 5,362</span></div><div class=\"ota-list\"><div class=\"ota-row is-best\" data-plat=\"booking\" data-price=\"32080\" data-currency=\"TWD\" data-room=\"雙人間A + 凱蒂貓客房－現代和風－（四人房） (2間組合)\" data-rank=\"0\"><span class=\"ota-name\">Booking.com</span><span class=\"ota-price\">TWD 32,080</span><a class=\"ota-link\" href=\"https://www.booking.com/hotel/jp/asakusa-tobu.zh-tw.html?checkin=2027-01-15&amp;checkout=2027-01-17&amp;group_adults=5&amp;no_rooms=2&amp;group_children=0&amp;selected_currency=TWD&amp;lang=zh-tw\" target=\"_blank\" rel=\"noopener\">前往</a></div><div class=\"ota-row\" data-plat=\"agoda\" data-price=\"32144\" data-currency=\"TWD\" data-room=\"電梯旁雙床房A（無景觀）\" data-rank=\"1\"><span class=\"ota-name\">Agoda</span><span class=\"ota-price\">TWD 32,144</span><a class=\"ota-link\" href=\"https://www.agoda.com/zh-tw/asakusa-tobu-hotel/hotel/tokyo-jp.html?checkIn=2027-01-15&amp;los=2&amp;rooms=3&amp;adults=5&amp;children=0&amp;currencyCode=TWD\" target=\"_blank\" rel=\"noopener\">前往</a></div><div class=\"ota-row\" data-plat=\"trip\" data-price=\"41367\" data-currency=\"TWD\" data-room=\"雙床房B\" data-rank=\"2\"><span class=\"ota-name\">Trip.com (TW站)</span><span class=\"ota-price\">TWD 41,367</span><a class=\"ota-link\" href=\"https://tw.trip.com/hotels/list?flexType=1&amp;districtId=0&amp;searchWord=%E6%B7%BA%E8%8D%89%E6%9D%B1%E6%AD%A6&amp;searchType=H&amp;optionId=57099041&amp;searchValue=31%7C57099041*31*57099041&amp;checkin=2027-01-15&amp;checkout=2027-01-17&amp;crn=2&amp;adult=5&amp;children=0&amp;curr=TWD&amp;locale=zh-TW\" target=\"_blank\" rel=\"noopener\">前往</a></div></div><div class=\"target-row\"><span class=\"target-label\">🎯 目標價</span><input type=\"number\" class=\"target-input\" min=\"0\" step=\"1\" placeholder=\"未設定\" value=\"27980\"><button type=\"button\" class=\"target-save-btn\">💾 同步</button><span class=\"target-status\"></span></div></div><div class=\"plan-box\" data-target-key=\"淺草東武飯店||含早餐方案\" data-current-price=\"35366\"><div class=\"plan-title\">含早餐方案</div><div class=\"winner-row\"><span class=\"winner-plat\">🏆 Booking.com 最低</span></div><div class=\"price-main\">TWD 35,366</div><div class=\"room-sub\">雙人間A + 凱蒂貓客房－現代和風－（四人房） (2間組合)</div><div class=\"meta-sub\">歷史最低：TWD 30,388 <span class=\"badge\">比最低高 TWD 4,978</span></div><div class=\"ota-list\"><div class=\"ota-row is-best\" data-plat=\"booking\" data-price=\"35366\" data-currency=\"TWD\" data-room=\"雙人間A + 凱蒂貓客房－現代和風－（四人房） (2間組合)\" data-rank=\"0\"><span class=\"ota-name\">Booking.com</span><span class=\"ota-price\">TWD 35,366</span><a class=\"ota-link\" href=\"https://www.booking.com/hotel/jp/asakusa-tobu.zh-tw.html?checkin=2027-01-15&amp;checkout=2027-01-17&amp;group_adults=5&amp;no_rooms=2&amp;group_children=0&amp;selected_currency=TWD&amp;lang=zh-tw\" target=\"_blank\" rel=\"noopener\">前往</a></div><div class=\"ota-row\" data-plat=\"agoda\" data-price=\"35539\" data-currency=\"TWD\" data-room=\"電梯旁雙床房A（無景觀）\" data-rank=\"1\"><span class=\"ota-name\">Agoda</span><span class=\"ota-price\">TWD 35,539</span><a class=\"ota-link\" href=\"https://www.agoda.com/zh-tw/asakusa-tobu-hotel/hotel/tokyo-jp.html?checkIn=2027-01-15&amp;los=2&amp;rooms=3&amp;adults=5&amp;children=0&amp;currencyCode=TWD\" target=\"_blank\" rel=\"noopener\">前往</a></div><div class=\"ota-row\" data-plat=\"trip\" data-price=\"44753\" data-currency=\"TWD\" data-room=\"舒適雙床房\" data-rank=\"2\"><span class=\"ota-name\">Trip.com (TW站)</span><span class=\"ota-price\">TWD 44,753</span><a class=\"ota-link\" href=\"https://tw.trip.com/hotels/list?flexType=1&amp;districtId=0&amp;searchWord=%E6%B7%BA%E8%8D%89%E6%9D%B1%E6%AD%A6&amp;searchType=H&amp;optionId=57099041&amp;searchValue=31%7C57099041*31*57099041&amp;checkin=2027-01-15&amp;checkout=2027-01-17&amp;crn=2&amp;adult=5&amp;children=0&amp;listFilters=5~1*5*1&amp;curr=TWD&amp;locale=zh-TW\" target=\"_blank\" rel=\"noopener\">前往</a></div></div><div class=\"target-row\"><span class=\"target-label\">🎯 目標價</span><input type=\"number\" class=\"target-input\" min=\"0\" step=\"1\" placeholder=\"未設定\" value=\"30000\"><button type=\"button\" class=\"target-save-btn\">💾 同步</button><span class=\"target-status\"></span></div></div></div></section><section class=\"hotel-card\"><div class=\"date-pill\">2027-01-17 ～ 2027-01-19</div><h2 class=\"hotel-name\">東京黎凡特東武酒店</h2><div class=\"plans-grid\"><div class=\"plan-box\" data-target-key=\"東京黎凡特東武酒店||不限早餐（最低價）\" data-current-price=\"18976\"><div class=\"plan-title\">不限早餐（最低價）</div><div class=\"winner-row\"><span class=\"winner-plat\">🏆 Agoda 最低</span></div><div class=\"price-main\">TWD 18,976</div><div class=\"room-sub\">標準房(兩床) - 禁菸</div><div class=\"meta-sub\">歷史最低：TWD 17,198 <span class=\"badge\">比最低高 TWD 1,778</span></div><div class=\"ota-list\"><div class=\"ota-row is-best\" data-plat=\"agoda\" data-price=\"18976\" data-currency=\"TWD\" data-room=\"標準房(兩床) - 禁菸\" data-rank=\"0\"><span class=\"ota-name\">Agoda</span><span class=\"ota-price\">TWD 18,976</span><a class=\"ota-link\" href=\"https://www.agoda.com/zh-tw/tobu-hotel-levant-tokyo/hotel/tokyo-jp.html?checkIn=2027-01-17&amp;los=2&amp;rooms=2&amp;adults=5&amp;children=0&amp;currencyCode=TWD\" target=\"_blank\" rel=\"noopener\">前往</a></div><div class=\"ota-row\" data-plat=\"trip\" data-price=\"30243\" data-currency=\"TWD\" data-room=\"單人房（無天空樹景）\" data-rank=\"1\"><span class=\"ota-name\">Trip.com (TW站)</span><span class=\"ota-price\">TWD 30,243</span><a class=\"ota-link\" href=\"https://tw.trip.com/hotels/list?flexType=1&amp;districtId=0&amp;searchWord=%E6%9D%B1%E4%BA%AC%E9%BB%8E%E5%87%A1%E7%89%B9%E6%9D%B1%E6%AD%A6&amp;searchType=H&amp;optionId=686270&amp;searchValue=31%7C686270*31*686270&amp;checkin=2027-01-17&amp;checkout=2027-01-19&amp;crn=2&amp;adult=5&amp;children=0&amp;curr=TWD&amp;locale=zh-TW\" target=\"_blank\" rel=\"noopener\">前往</a></div><div class=\"ota-row\" data-plat=\"booking\" data-price=\"31663\" data-currency=\"TWD\" data-room=\"Quadruple Room - Non-Smoking - No Tower View + Economy Twin Room - Non-Smoking - No Tower View (3+2 組合)\" data-rank=\"2\"><span class=\"ota-name\">Booking.com</span><span class=\"ota-price\">TWD 31,663</span><a class=\"ota-link\" href=\"https://www.booking.com/hotel/jp/tobu-levant-tokyo.zh-tw.html?checkin=2027-01-17&amp;checkout=2027-01-19&amp;group_adults=5&amp;no_rooms=2&amp;group_children=0&amp;selected_currency=TWD&amp;lang=zh-tw\" target=\"_blank\" rel=\"noopener\">前往</a></div></div><div class=\"target-row\"><span class=\"target-label\">🎯 目標價</span><input type=\"number\" class=\"target-input\" min=\"0\" step=\"1\" placeholder=\"未設定\" value=\"22156\"><button type=\"button\" class=\"target-save-btn\">💾 同步</button><span class=\"target-status\"></span></div></div><div class=\"plan-box\" data-target-key=\"東京黎凡特東武酒店||含早餐方案\" data-current-price=\"23273\"><div class=\"plan-title\">含早餐方案</div><div class=\"winner-row\"><span class=\"winner-plat\">🏆 Agoda 最低</span></div><div class=\"price-main\">TWD 23,273</div><div class=\"room-sub\">標準房(兩床) - 禁菸</div><div class=\"meta-sub\">歷史最低：TWD 23,273 <span class=\"badge low\">★ 目前即歷史最低</span></div><div class=\"ota-list\"><div class=\"ota-row is-best\" data-plat=\"agoda\" data-price=\"23273\" data-currency=\"TWD\" data-room=\"標準房(兩床) - 禁菸\" data-rank=\"0\"><span class=\"ota-name\">Agoda</span><span class=\"ota-price\">TWD 23,273</span><a class=\"ota-link\" href=\"https://www.agoda.com/zh-tw/tobu-hotel-levant-tokyo/hotel/tokyo-jp.html?checkIn=2027-01-17&amp;los=2&amp;rooms=2&amp;adults=5&amp;children=0&amp;currencyCode=TWD\" target=\"_blank\" rel=\"noopener\">前往</a></div><div class=\"ota-row\" data-plat=\"trip\" data-price=\"34392\" data-currency=\"TWD\" data-room=\"單人房（無天空樹景）\" data-rank=\"1\"><span class=\"ota-name\">Trip.com (TW站)</span><span class=\"ota-price\">TWD 34,392</span><a class=\"ota-link\" href=\"https://tw.trip.com/hotels/list?flexType=1&amp;districtId=0&amp;searchWord=%E6%9D%B1%E4%BA%AC%E9%BB%8E%E5%87%A1%E7%89%B9%E6%9D%B1%E6%AD%A6&amp;searchType=H&amp;optionId=686270&amp;searchValue=31%7C686270*31*686270&amp;checkin=2027-01-17&amp;checkout=2027-01-19&amp;crn=2&amp;adult=5&amp;children=0&amp;listFilters=5~1*5*1&amp;curr=TWD&amp;locale=zh-TW\" target=\"_blank\" rel=\"noopener\">前往</a></div><div class=\"ota-row\" data-plat=\"booking\" data-price=\"35899\" data-currency=\"TWD\" data-room=\"Quadruple Room - Non-Smoking - No Tower View + Economy Twin Room - Non-Smoking - No Tower View (3+2 組合)\" data-rank=\"2\"><span class=\"ota-name\">Booking.com</span><span class=\"ota-price\">TWD 35,899</span><a class=\"ota-link\" href=\"https://www.booking.com/hotel/jp/tobu-levant-tokyo.zh-tw.html?checkin=2027-01-17&amp;checkout=2027-01-19&amp;group_adults=5&amp;no_rooms=2&amp;group_children=0&amp;selected_currency=TWD&amp;lang=zh-tw\" target=\"_blank\" rel=\"noopener\">前往</a></div></div><div class=\"target-row\"><span class=\"target-label\">🎯 目標價</span><input type=\"number\" class=\"target-input\" min=\"0\" step=\"1\" placeholder=\"未設定\" value=\"24000\"><button type=\"button\" class=\"target-save-btn\">💾 同步</button><span class=\"target-status\"></span></div></div></div></section>",
   "chart_payload": {
     "labels": [
       "11-18 17:33",
@@ -42,7 +42,8 @@
       "12-03 20:05",
       "12-04 08:05",
       "12-04 20:06",
-      "12-05 08:06"
+      "12-05 08:06",
+      "12-05 20:05"
     ],
     "hotels": [
       "東京黎凡特東武酒店",
@@ -89,7 +90,8 @@
             27537.0,
             31298.0,
             null,
-            35406.0
+            35406.0,
+            30243.0
           ]
         },
         {
@@ -131,7 +133,8 @@
             40065.0,
             41244.0,
             41275.0,
-            null
+            null,
+            41367.0
           ]
         }
       ],
@@ -142,6 +145,7 @@
             "data": [
               18760.0,
               18976.0,
+              null,
               null,
               null,
               null,
@@ -218,6 +222,7 @@
               31663.0,
               null,
               null,
+              null,
               null
             ]
           },
@@ -260,7 +265,8 @@
               27537.0,
               31298.0,
               null,
-              35406.0
+              35406.0,
+              30243.0
             ]
           }
         ],
@@ -270,6 +276,7 @@
             "data": [
               75761.0,
               32144.0,
+              null,
               null,
               null,
               null,
@@ -346,6 +353,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -388,7 +396,8 @@
               40065.0,
               41244.0,
               41275.0,
-              null
+              null,
+              41367.0
             ]
           }
         ]
@@ -435,7 +444,8 @@
             32411.0,
             36360.0,
             35455.0,
-            39912.0
+            39912.0,
+            34392.0
           ]
         },
         {
@@ -477,7 +487,8 @@
             43445.0,
             44619.0,
             44651.0,
-            null
+            null,
+            44753.0
           ]
         }
       ],
@@ -488,6 +499,7 @@
             "data": [
               23273.0,
               23273.0,
+              null,
               null,
               null,
               null,
@@ -564,6 +576,7 @@
               35899.0,
               null,
               null,
+              null,
               null
             ]
           },
@@ -606,7 +619,8 @@
               32411.0,
               36360.0,
               35455.0,
-              39912.0
+              39912.0,
+              34392.0
             ]
           }
         ],
@@ -616,6 +630,7 @@
             "data": [
               83831.0,
               35539.0,
+              null,
               null,
               null,
               null,
@@ -692,6 +707,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -734,7 +750,8 @@
               43445.0,
               44619.0,
               44651.0,
-              null
+              null,
+              44753.0
             ]
           }
         ]
@@ -780,7 +797,8 @@
           27537.0,
           31298.0,
           null,
-          35406.0
+          35406.0,
+          30243.0
         ]
       },
       {
@@ -822,7 +840,8 @@
           40065.0,
           41244.0,
           41275.0,
-          null
+          null,
+          41367.0
         ]
       }
     ],
@@ -833,6 +852,7 @@
           "data": [
             18760.0,
             18976.0,
+            null,
             null,
             null,
             null,
@@ -909,6 +929,7 @@
             31663.0,
             null,
             null,
+            null,
             null
           ]
         },
@@ -951,7 +972,8 @@
             27537.0,
             31298.0,
             null,
-            35406.0
+            35406.0,
+            30243.0
           ]
         }
       ],
@@ -961,6 +983,7 @@
           "data": [
             75761.0,
             32144.0,
+            null,
             null,
             null,
             null,
@@ -1037,6 +1060,7 @@
             null,
             null,
             null,
+            null,
             null
           ]
         },
@@ -1079,7 +1103,8 @@
             40065.0,
             41244.0,
             41275.0,
-            null
+            null,
+            41367.0
           ]
         }
       ]
