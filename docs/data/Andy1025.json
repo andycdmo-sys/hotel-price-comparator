@@ -1,9 +1,9 @@
 {
   "user_id": "Andy1025",
   "title": "Andy1025 的飯店比價看板",
-  "subtitle": "條件：2 成人 + 1 兒童 (11歲) ｜ 幣別：TWD 含稅 ｜ 最後更新：2026-12-09 20:05:06",
-  "updated_at": "2026-12-09 20:05:06",
-  "cards_html": "<section class=\"hotel-card\"><div class=\"date-pill\">2027-01-26 ～ 2027-01-27</div><h2 class=\"hotel-name\">沖繩餘家弗飯店</h2><div class=\"plans-grid\"><div class=\"plan-box\" data-target-key=\"沖繩餘家弗飯店||不限早餐（最低價）\" data-current-price=\"2655\"><div class=\"plan-title\">不限早餐（最低價）</div><div class=\"winner-row\"><span class=\"winner-plat\">🏆 Booking.com 最低</span></div><div class=\"price-main\">TWD 2,655</div><div class=\"room-sub\">經濟雙床間- 禁煙</div><div class=\"meta-sub\">歷史最低：TWD 2,439 <span class=\"badge\">比最低高 TWD 216</span></div><div class=\"ota-list\"><div class=\"ota-row is-best\" data-plat=\"booking\" data-price=\"2655\" data-currency=\"TWD\" data-room=\"經濟雙床間- 禁煙\" data-rank=\"0\"><span class=\"ota-name\">Booking.com</span><span class=\"ota-price\">TWD 2,655</span><a class=\"ota-link\" href=\"https://www.booking.com/hotel/jp/yugafu-inn-okinawa.zh-tw.html?checkin=2027-01-26&amp;checkout=2027-01-27&amp;group_adults=2&amp;no_rooms=1&amp;group_children=1&amp;age=11&amp;selected_currency=TWD&amp;lang=zh-tw\" target=\"_blank\" rel=\"noopener\">前往</a></div><div class=\"ota-row\" data-plat=\"trip\" data-price=\"2926\" data-currency=\"TWD\" data-room=\"經濟雙床房\" data-rank=\"1\"><span class=\"ota-name\">Trip.com (TW站)</span><span class=\"ota-price\">TWD 2,926</span><a class=\"ota-link\" href=\"https://tw.trip.com/hotels/list?flexType=1&amp;cityId=35747&amp;provinceId=11059&amp;districtId=0&amp;countryId=78&amp;searchWord=%E6%B2%96%E7%B9%A9%E9%A4%98%E5%AE%B6%E5%BC%97&amp;searchType=H&amp;optionId=704038&amp;searchValue=31%7C704038*31*704038&amp;checkin=2027-01-26&amp;checkout=2027-01-27&amp;crn=1&amp;adult=2&amp;children=1&amp;ages=11&amp;curr=TWD&amp;locale=zh-TW\" target=\"_blank\" rel=\"noopener\">前往</a></div><div class=\"ota-row\" data-plat=\"agoda\" data-price=\"2931\" data-currency=\"TWD\" data-room=\"Economy Twin Room - Non Smoking -\" data-rank=\"2\"><span class=\"ota-name\">Agoda</span><span class=\"ota-price\">TWD 2,931</span><a class=\"ota-link\" href=\"https://www.agoda.com/zh-tw/hotel-yugaf-inn-okinawa/hotel/okinawa-main-island-jp.html?checkIn=2027-01-26&amp;los=1&amp;rooms=1&amp;adults=2&amp;children=1&amp;childages=11&amp;currencyCode=TWD\" target=\"_blank\" rel=\"noopener\">前往</a></div></div><div class=\"target-row\"><span class=\"target-label\">🎯 目標價</span><input type=\"number\" class=\"target-input\" min=\"0\" step=\"1\" placeholder=\"未設定\" value=\"\"><button type=\"button\" class=\"target-save-btn\">💾 同步</button><span class=\"target-status\"></span></div></div><div class=\"plan-box\" data-target-key=\"沖繩餘家弗飯店||含早餐方案\" data-current-price=\"3395\"><div class=\"plan-title\">含早餐方案</div><div class=\"winner-row\"><span class=\"winner-plat\">🏆 Booking.com 最低</span></div><div class=\"price-main\">TWD 3,395</div><div class=\"room-sub\">經濟雙床間- 禁煙</div><div class=\"meta-sub\">歷史最低：TWD 3,118 <span class=\"badge\">比最低高 TWD 277</span></div><div class=\"ota-list\"><div class=\"ota-row is-best\" data-plat=\"booking\" data-price=\"3395\" data-currency=\"TWD\" data-room=\"經濟雙床間- 禁煙\" data-rank=\"0\"><span class=\"ota-name\">Booking.com</span><span class=\"ota-price\">TWD 3,395</span><a class=\"ota-link\" href=\"https://www.booking.com/hotel/jp/yugafu-inn-okinawa.zh-tw.html?checkin=2027-01-26&amp;checkout=2027-01-27&amp;group_adults=2&amp;no_rooms=1&amp;group_children=1&amp;age=11&amp;selected_currency=TWD&amp;lang=zh-tw\" target=\"_blank\" rel=\"noopener\">前往</a></div><div class=\"ota-row\" data-plat=\"agoda\" data-price=\"4044\" data-currency=\"TWD\" data-room=\"Economy Twin for 3 people\" data-rank=\"1\"><span class=\"ota-name\">Agoda</span><span class=\"ota-price\">TWD 4,044</span><a class=\"ota-link\" href=\"https://www.agoda.com/zh-tw/hotel-yugaf-inn-okinawa/hotel/okinawa-main-island-jp.html?checkIn=2027-01-26&amp;los=1&amp;rooms=1&amp;adults=2&amp;children=1&amp;childages=11&amp;currencyCode=TWD\" target=\"_blank\" rel=\"noopener\">前往</a></div><div class=\"ota-row\" data-plat=\"trip\" data-price=\"4076\" data-currency=\"TWD\" data-room=\"經濟雙床房\" data-rank=\"2\"><span class=\"ota-name\">Trip.com (TW站)</span><span class=\"ota-price\">TWD 4,076</span><a class=\"ota-link\" href=\"https://tw.trip.com/hotels/list?flexType=1&amp;cityId=35747&amp;provinceId=11059&amp;districtId=0&amp;countryId=78&amp;searchWord=%E6%B2%96%E7%B9%A9%E9%A4%98%E5%AE%B6%E5%BC%97&amp;searchType=H&amp;optionId=704038&amp;searchValue=31%7C704038*31*704038&amp;checkin=2027-01-26&amp;checkout=2027-01-27&amp;crn=1&amp;adult=2&amp;children=1&amp;ages=11&amp;listFilters=5~1*5*1&amp;curr=TWD&amp;locale=zh-TW\" target=\"_blank\" rel=\"noopener\">前往</a></div></div><div class=\"target-row\"><span class=\"target-label\">🎯 目標價</span><input type=\"number\" class=\"target-input\" min=\"0\" step=\"1\" placeholder=\"未設定\" value=\"4193\"><button type=\"button\" class=\"target-save-btn\">💾 同步</button><span class=\"target-status\"></span></div></div></div></section><section class=\"hotel-card\"><div class=\"date-pill\">2027-01-27 ～ 2027-01-28</div><h2 class=\"hotel-name\">REF沖繩體育館by Vessel酒店集團</h2><div class=\"plans-grid\"><div class=\"plan-box\" data-target-key=\"REF沖繩體育館by Vessel酒店集團||不限早餐（最低價）\" data-current-price=\"3337\"><div class=\"plan-title\">不限早餐（最低價）</div><div class=\"winner-row\"><span class=\"winner-plat\">🏆 Trip.com (TW站) 最低</span></div><div class=\"price-main\">TWD 3,337</div><div class=\"room-sub\">標準房-帶淋浴設施（禁菸）</div><div class=\"meta-sub\">歷史最低：TWD 3,214 <span class=\"badge\">比最低高 TWD 123</span></div><div class=\"ota-list\"><div class=\"ota-row is-best\" data-plat=\"trip\" data-price=\"3337\" data-currency=\"TWD\" data-room=\"標準房-帶淋浴設施（禁菸）\" data-rank=\"0\"><span class=\"ota-name\">Trip.com (TW站)</span><span class=\"ota-price\">TWD 3,337</span><a class=\"ota-link\" href=\"https://tw.trip.com/hotels/list?flexType=1&amp;cityId=35747&amp;provinceId=11059&amp;districtId=0&amp;countryId=78&amp;searchWord=REF%E6%B2%96%E7%B9%A9%E9%AB%94%E8%82%B2%E9%A4%A8by%20Vessel%E9%85%92%E5%BA%97%E9%9B%86%E5%9C%98&amp;searchType=H&amp;optionId=106709440&amp;searchValue=31%7C106709440*31*106709440&amp;checkin=2027-01-27&amp;checkout=2027-01-28&amp;crn=1&amp;adult=2&amp;children=1&amp;ages=11&amp;curr=TWD&amp;locale=zh-TW\" target=\"_blank\" rel=\"noopener\">前往</a></div><div class=\"ota-row\" data-plat=\"booking\" data-price=\"5144\" data-currency=\"TWD\" data-room=\"高級雙床房\" data-rank=\"1\"><span class=\"ota-name\">Booking.com</span><span class=\"ota-price\">TWD 5,144</span><a class=\"ota-link\" href=\"https://www.booking.com/hotel/jp/rehuchong-nawa-arinaby-betuseruhoteruzu.zh-tw.html?checkin=2027-01-27&amp;checkout=2027-01-28&amp;group_adults=2&amp;no_rooms=1&amp;group_children=1&amp;age=11&amp;selected_currency=TWD&amp;lang=zh-tw\" target=\"_blank\" rel=\"noopener\">前往</a></div><div class=\"ota-row\" data-plat=\"agoda\" data-price=\"5176\" data-currency=\"TWD\" data-room=\"客房(兩床) - 有淋浴間/禁菸\" data-rank=\"2\"><span class=\"ota-name\">Agoda</span><span class=\"ota-price\">TWD 5,176</span><a class=\"ota-link\" href=\"https://www.agoda.com/zh-tw/ref-okinawa-arena-by-vessel-hotels/hotel/okinawa-main-island-jp.html?checkIn=2027-01-27&amp;los=1&amp;rooms=1&amp;adults=2&amp;children=1&amp;childages=11&amp;currencyCode=TWD\" target=\"_blank\" rel=\"noopener\">前往</a></div></div><div class=\"target-row\"><span class=\"target-label\">🎯 目標價</span><input type=\"number\" class=\"target-input\" min=\"0\" step=\"1\" placeholder=\"未設定\" value=\"2982\"><button type=\"button\" class=\"target-save-btn\">💾 同步</button><span class=\"target-status\"></span></div></div><div class=\"plan-box\" data-target-key=\"REF沖繩體育館by Vessel酒店集團||含早餐方案\" data-current-price=\"3959\"><div class=\"plan-title\">含早餐方案</div><div class=\"winner-row\"><span class=\"winner-plat\">🏆 Trip.com (TW站) 最低</span></div><div class=\"price-main\">TWD 3,959</div><div class=\"room-sub\">標準房-帶淋浴設施（禁菸）</div><div class=\"meta-sub\">歷史最低：TWD 3,857 <span class=\"badge\">比最低高 TWD 102</span></div><div class=\"ota-list\"><div class=\"ota-row is-best\" data-plat=\"trip\" data-price=\"3959\" data-currency=\"TWD\" data-room=\"標準房-帶淋浴設施（禁菸）\" data-rank=\"0\"><span class=\"ota-name\">Trip.com (TW站)</span><span class=\"ota-price\">TWD 3,959</span><a class=\"ota-link\" href=\"https://tw.trip.com/hotels/list?flexType=1&amp;cityId=35747&amp;provinceId=11059&amp;districtId=0&amp;countryId=78&amp;searchWord=REF%E6%B2%96%E7%B9%A9%E9%AB%94%E8%82%B2%E9%A4%A8by%20Vessel%E9%85%92%E5%BA%97%E9%9B%86%E5%9C%98&amp;searchType=H&amp;optionId=106709440&amp;searchValue=31%7C106709440*31*106709440&amp;checkin=2027-01-27&amp;checkout=2027-01-28&amp;crn=1&amp;adult=2&amp;children=1&amp;ages=11&amp;listFilters=5~1*5*1&amp;curr=TWD&amp;locale=zh-TW\" target=\"_blank\" rel=\"noopener\">前往</a></div><div class=\"ota-row\" data-plat=\"agoda\" data-price=\"5176\" data-currency=\"TWD\" data-room=\"客房(兩床) - 有淋浴間/禁菸\" data-rank=\"1\"><span class=\"ota-name\">Agoda</span><span class=\"ota-price\">TWD 5,176</span><a class=\"ota-link\" href=\"https://www.agoda.com/zh-tw/ref-okinawa-arena-by-vessel-hotels/hotel/okinawa-main-island-jp.html?checkIn=2027-01-27&amp;los=1&amp;rooms=1&amp;adults=2&amp;children=1&amp;childages=11&amp;currencyCode=TWD\" target=\"_blank\" rel=\"noopener\">前往</a></div><div class=\"ota-row\" data-plat=\"booking\" data-price=\"5854\" data-currency=\"TWD\" data-room=\"高級雙床房\" data-rank=\"2\"><span class=\"ota-name\">Booking.com</span><span class=\"ota-price\">TWD 5,854</span><a class=\"ota-link\" href=\"https://www.booking.com/hotel/jp/rehuchong-nawa-arinaby-betuseruhoteruzu.zh-tw.html?checkin=2027-01-27&amp;checkout=2027-01-28&amp;group_adults=2&amp;no_rooms=1&amp;group_children=1&amp;age=11&amp;selected_currency=TWD&amp;lang=zh-tw\" target=\"_blank\" rel=\"noopener\">前往</a></div></div><div class=\"target-row\"><span class=\"target-label\">🎯 目標價</span><input type=\"number\" class=\"target-input\" min=\"0\" step=\"1\" placeholder=\"未設定\" value=\"\"><button type=\"button\" class=\"target-save-btn\">💾 同步</button><span class=\"target-status\"></span></div></div></div></section><section class=\"hotel-card\"><div class=\"date-pill\">2027-01-28 ～ 2027-01-29</div><h2 class=\"hotel-name\">B/C 那霸飯店</h2><div class=\"plans-grid\"><div class=\"plan-box\" data-target-key=\"B/C 那霸飯店||不限早餐（最低價）\" data-current-price=\"2647\"><div class=\"plan-title\">不限早餐（最低價）</div><div class=\"winner-row\"><span class=\"winner-plat\">🏆 Trip.com (TW站) 最低</span></div><div class=\"price-main\">TWD 2,647</div><div class=\"room-sub\">大床房帶梳化床無煙房（不含租車）</div><div class=\"meta-sub\">歷史最低：TWD 2,291 <span class=\"badge\">比最低高 TWD 356</span></div><div class=\"ota-list\"><div class=\"ota-row is-best\" data-plat=\"trip\" data-price=\"2647\" data-currency=\"TWD\" data-room=\"大床房帶梳化床無煙房（不含租車）\" data-rank=\"0\"><span class=\"ota-name\">Trip.com (TW站)</span><span class=\"ota-price\">TWD 2,647</span><a class=\"ota-link\" href=\"https://tw.trip.com/hotels/list?flexType=1&amp;cityId=35747&amp;provinceId=11059&amp;districtId=0&amp;countryId=78&amp;searchWord=B/C%20%E9%82%A3%E9%9C%B8&amp;searchType=H&amp;optionId=120097372&amp;searchValue=31%7C120097372*31*120097372&amp;checkin=2027-01-28&amp;checkout=2027-01-29&amp;crn=1&amp;adult=2&amp;children=1&amp;ages=11&amp;curr=TWD&amp;locale=zh-TW\" target=\"_blank\" rel=\"noopener\">前往</a></div><div class=\"ota-row\" data-plat=\"agoda\" data-price=\"3102\" data-currency=\"TWD\" data-room=\"客房(大床+沙發床) - 無租車服務\" data-rank=\"1\"><span class=\"ota-name\">Agoda</span><span class=\"ota-price\">TWD 3,102</span><a class=\"ota-link\" href=\"https://www.agoda.com/zh-tw/b-c-hotel/hotel/okinawa-main-island-jp.html?checkIn=2027-01-28&amp;los=1&amp;rooms=1&amp;adults=2&amp;children=1&amp;childages=11&amp;currencyCode=TWD\" target=\"_blank\" rel=\"noopener\">前往</a></div></div><div class=\"target-row\"><span class=\"target-label\">🎯 目標價</span><input type=\"number\" class=\"target-input\" min=\"0\" step=\"1\" placeholder=\"未設定\" value=\"2066\"><button type=\"button\" class=\"target-save-btn\">💾 同步</button><span class=\"target-status\"></span></div></div><div class=\"plan-box\" data-target-key=\"B/C 那霸飯店||含早餐方案\" data-current-price=\"2647\"><div class=\"plan-title\">含早餐方案</div><div class=\"winner-row\"><span class=\"winner-plat\">🏆 Trip.com (TW站) 最低</span></div><div class=\"price-main\">TWD 2,647</div><div class=\"room-sub\">大床房帶梳化床無煙房（不含租車）</div><div class=\"meta-sub\">歷史最低：TWD 2,291 <span class=\"badge\">比最低高 TWD 356</span></div><div class=\"ota-list\"><div class=\"ota-row is-best\" data-plat=\"trip\" data-price=\"2647\" data-currency=\"TWD\" data-room=\"大床房帶梳化床無煙房（不含租車）\" data-rank=\"0\"><span class=\"ota-name\">Trip.com (TW站)</span><span class=\"ota-price\">TWD 2,647</span><a class=\"ota-link\" href=\"https://tw.trip.com/hotels/list?flexType=1&amp;cityId=35747&amp;provinceId=11059&amp;districtId=0&amp;countryId=78&amp;searchWord=B/C%20%E9%82%A3%E9%9C%B8&amp;searchType=H&amp;optionId=120097372&amp;searchValue=31%7C120097372*31*120097372&amp;checkin=2027-01-28&amp;checkout=2027-01-29&amp;crn=1&amp;adult=2&amp;children=1&amp;ages=11&amp;listFilters=5~1*5*1&amp;curr=TWD&amp;locale=zh-TW\" target=\"_blank\" rel=\"noopener\">前往</a></div><div class=\"ota-row\" data-plat=\"agoda\" data-price=\"4290\" data-currency=\"TWD\" data-room=\"加大雙人床房\" data-rank=\"1\"><span class=\"ota-name\">Agoda</span><span class=\"ota-price\">TWD 4,290</span><a class=\"ota-link\" href=\"https://www.agoda.com/zh-tw/b-c-hotel/hotel/okinawa-main-island-jp.html?checkIn=2027-01-28&amp;los=1&amp;rooms=1&amp;adults=2&amp;children=1&amp;childages=11&amp;currencyCode=TWD\" target=\"_blank\" rel=\"noopener\">前往</a></div></div><div class=\"target-row\"><span class=\"target-label\">🎯 目標價</span><input type=\"number\" class=\"target-input\" min=\"0\" step=\"1\" placeholder=\"未設定\" value=\"2066\"><button type=\"button\" class=\"target-save-btn\">💾 同步</button><span class=\"target-status\"></span></div></div></div></section><section class=\"hotel-card\"><div class=\"date-pill\">2027-01-29 ～ 2027-01-30</div><h2 class=\"hotel-name\">艾斯汀納特飯店</h2><div class=\"plans-grid\"><div class=\"plan-box\" data-target-key=\"艾斯汀納特飯店||不限早餐（最低價）\" data-current-price=\"2758\"><div class=\"plan-title\">不限早餐（最低價）</div><div class=\"winner-row\"><span class=\"winner-plat\">🏆 Agoda 最低</span></div><div class=\"price-main\">TWD 2,758</div><div class=\"room-sub\">劇院房(兩床)</div><div class=\"meta-sub\">歷史最低：TWD 1,951 <span class=\"badge\">比最低高 TWD 807</span></div><div class=\"ota-list\"><div class=\"ota-row is-best\" data-plat=\"agoda\" data-price=\"2758\" data-currency=\"TWD\" data-room=\"劇院房(兩床)\" data-rank=\"0\"><span class=\"ota-name\">Agoda</span><span class=\"ota-price\">TWD 2,758</span><a class=\"ota-link\" href=\"https://www.agoda.com/zh-tw/estinate-hotel/hotel/okinawa-main-island-jp.html?checkIn=2027-01-29&amp;los=1&amp;rooms=1&amp;adults=2&amp;children=1&amp;childages=11&amp;currencyCode=TWD\" target=\"_blank\" rel=\"noopener\">前往</a></div><div class=\"ota-row\" data-plat=\"booking\" data-price=\"3388\" data-currency=\"TWD\" data-room=\"沖繩現代雙人房\" data-rank=\"1\"><span class=\"ota-name\">Booking.com</span><span class=\"ota-price\">TWD 3,388</span><a class=\"ota-link\" href=\"https://www.booking.com/hotel/jp/estination.zh-tw.html?checkin=2027-01-29&amp;checkout=2027-01-30&amp;group_adults=2&amp;no_rooms=1&amp;group_children=1&amp;age=11&amp;selected_currency=TWD&amp;lang=zh-tw\" target=\"_blank\" rel=\"noopener\">前往</a></div><div class=\"ota-row\" data-plat=\"trip\" data-price=\"3502\" data-currency=\"TWD\" data-room=\"沖繩現代雙人床房\" data-rank=\"2\"><span class=\"ota-name\">Trip.com (TW站)</span><span class=\"ota-price\">TWD 3,502</span><a class=\"ota-link\" href=\"https://tw.trip.com/hotels/list?flexType=1&amp;cityId=35747&amp;provinceId=11059&amp;districtId=0&amp;countryId=78&amp;searchWord=%E8%89%BE%E6%96%AF%E6%B1%80%E7%B4%8D%E7%89%B9&amp;searchType=H&amp;optionId=2845951&amp;searchValue=31%7C2845951*31*2845951&amp;checkin=2027-01-29&amp;checkout=2027-01-30&amp;crn=1&amp;adult=2&amp;children=1&amp;ages=11&amp;curr=TWD&amp;locale=zh-TW\" target=\"_blank\" rel=\"noopener\">前往</a></div></div><div class=\"target-row\"><span class=\"target-label\">🎯 目標價</span><input type=\"number\" class=\"target-input\" min=\"0\" step=\"1\" placeholder=\"未設定\" value=\"1957\"><button type=\"button\" class=\"target-save-btn\">💾 同步</button><span class=\"target-status\"></span></div></div><div class=\"plan-box\" data-target-key=\"艾斯汀納特飯店||含早餐方案\" data-current-price=\"3388\"><div class=\"plan-title\">含早餐方案</div><div class=\"winner-row\"><span class=\"winner-plat\">🏆 Booking.com 最低</span></div><div class=\"price-main\">TWD 3,388</div><div class=\"room-sub\">沖繩現代雙人房</div><div class=\"meta-sub\">歷史最低：TWD 2,415 <span class=\"badge\">比最低高 TWD 973</span></div><div class=\"ota-list\"><div class=\"ota-row is-best\" data-plat=\"booking\" data-price=\"3388\" data-currency=\"TWD\" data-room=\"沖繩現代雙人房\" data-rank=\"0\"><span class=\"ota-name\">Booking.com</span><span class=\"ota-price\">TWD 3,388</span><a class=\"ota-link\" href=\"https://www.booking.com/hotel/jp/estination.zh-tw.html?checkin=2027-01-29&amp;checkout=2027-01-30&amp;group_adults=2&amp;no_rooms=1&amp;group_children=1&amp;age=11&amp;selected_currency=TWD&amp;lang=zh-tw\" target=\"_blank\" rel=\"noopener\">前往</a></div><div class=\"ota-row\" data-plat=\"agoda\" data-price=\"3714\" data-currency=\"TWD\" data-room=\"劇院房(兩床)\" data-rank=\"1\"><span class=\"ota-name\">Agoda</span><span class=\"ota-price\">TWD 3,714</span><a class=\"ota-link\" href=\"https://www.agoda.com/zh-tw/estinate-hotel/hotel/okinawa-main-island-jp.html?checkIn=2027-01-29&amp;los=1&amp;rooms=1&amp;adults=2&amp;children=1&amp;childages=11&amp;currencyCode=TWD\" target=\"_blank\" rel=\"noopener\">前往</a></div><div class=\"ota-row\" data-plat=\"trip\" data-price=\"3964\" data-currency=\"TWD\" data-room=\"沖繩現代雙人床房\" data-rank=\"2\"><span class=\"ota-name\">Trip.com (TW站)</span><span class=\"ota-price\">TWD 3,964</span><a class=\"ota-link\" href=\"https://tw.trip.com/hotels/list?flexType=1&amp;cityId=35747&amp;provinceId=11059&amp;districtId=0&amp;countryId=78&amp;searchWord=%E8%89%BE%E6%96%AF%E6%B1%80%E7%B4%8D%E7%89%B9&amp;searchType=H&amp;optionId=2845951&amp;searchValue=31%7C2845951*31*2845951&amp;checkin=2027-01-29&amp;checkout=2027-01-30&amp;crn=1&amp;adult=2&amp;children=1&amp;ages=11&amp;listFilters=5~1*5*1&amp;curr=TWD&amp;locale=zh-TW\" target=\"_blank\" rel=\"noopener\">前往</a></div></div><div class=\"target-row\"><span class=\"target-label\">🎯 目標價</span><input type=\"number\" class=\"target-input\" min=\"0\" step=\"1\" placeholder=\"未設定\" value=\"\"><button type=\"button\" class=\"target-save-btn\">💾 同步</button><span class=\"target-status\"></span></div></div></div></section>",
+  "subtitle": "條件：2 成人 + 1 兒童 (11歲) ｜ 幣別：TWD 含稅 ｜ 最後更新：2026-12-10 08:04:34",
+  "updated_at": "2026-12-10 08:04:34",
+  "cards_html": "<section class=\"hotel-card\"><div class=\"date-pill\">2027-01-26 ～ 2027-01-27</div><h2 class=\"hotel-name\">沖繩餘家弗飯店</h2><div class=\"plans-grid\"><div class=\"plan-box\" data-target-key=\"沖繩餘家弗飯店||不限早餐（最低價）\" data-current-price=\"2650\"><div class=\"plan-title\">不限早餐（最低價）</div><div class=\"winner-row\"><span class=\"winner-plat\">🏆 Booking.com 最低</span></div><div class=\"price-main\">TWD 2,650</div><div class=\"room-sub\">經濟雙床間- 禁煙</div><div class=\"meta-sub\">歷史最低：TWD 2,439 <span class=\"badge\">比最低高 TWD 211</span></div><div class=\"ota-list\"><div class=\"ota-row is-best\" data-plat=\"booking\" data-price=\"2650\" data-currency=\"TWD\" data-room=\"經濟雙床間- 禁煙\" data-rank=\"0\"><span class=\"ota-name\">Booking.com</span><span class=\"ota-price\">TWD 2,650</span><a class=\"ota-link\" href=\"https://www.booking.com/hotel/jp/yugafu-inn-okinawa.zh-tw.html?checkin=2027-01-26&amp;checkout=2027-01-27&amp;group_adults=2&amp;no_rooms=1&amp;group_children=1&amp;age=11&amp;selected_currency=TWD&amp;lang=zh-tw\" target=\"_blank\" rel=\"noopener\">前往</a></div><div class=\"ota-row\" data-plat=\"agoda\" data-price=\"2926\" data-currency=\"TWD\" data-room=\"Economy Twin Room - Non Smoking -\" data-rank=\"1\"><span class=\"ota-name\">Agoda</span><span class=\"ota-price\">TWD 2,926</span><a class=\"ota-link\" href=\"https://www.agoda.com/zh-tw/hotel-yugaf-inn-okinawa/hotel/okinawa-main-island-jp.html?checkIn=2027-01-26&amp;los=1&amp;rooms=1&amp;adults=2&amp;children=1&amp;childages=11&amp;currencyCode=TWD\" target=\"_blank\" rel=\"noopener\">前往</a></div><div class=\"ota-row\" data-plat=\"trip\" data-price=\"2930\" data-currency=\"TWD\" data-room=\"經濟雙床房\" data-rank=\"2\"><span class=\"ota-name\">Trip.com (TW站)</span><span class=\"ota-price\">TWD 2,930</span><a class=\"ota-link\" href=\"https://tw.trip.com/hotels/list?flexType=1&amp;cityId=35747&amp;provinceId=11059&amp;districtId=0&amp;countryId=78&amp;searchWord=%E6%B2%96%E7%B9%A9%E9%A4%98%E5%AE%B6%E5%BC%97&amp;searchType=H&amp;optionId=704038&amp;searchValue=31%7C704038*31*704038&amp;checkin=2027-01-26&amp;checkout=2027-01-27&amp;crn=1&amp;adult=2&amp;children=1&amp;ages=11&amp;curr=TWD&amp;locale=zh-TW\" target=\"_blank\" rel=\"noopener\">前往</a></div></div><div class=\"target-row\"><span class=\"target-label\">🎯 目標價</span><input type=\"number\" class=\"target-input\" min=\"0\" step=\"1\" placeholder=\"未設定\" value=\"\"><button type=\"button\" class=\"target-save-btn\">💾 同步</button><span class=\"target-status\"></span></div></div><div class=\"plan-box\" data-target-key=\"沖繩餘家弗飯店||含早餐方案\" data-current-price=\"3388\"><div class=\"plan-title\">含早餐方案</div><div class=\"winner-row\"><span class=\"winner-plat\">🏆 Booking.com 最低</span></div><div class=\"price-main\">TWD 3,388</div><div class=\"room-sub\">經濟雙床間- 禁煙</div><div class=\"meta-sub\">歷史最低：TWD 3,118 <span class=\"badge\">比最低高 TWD 270</span></div><div class=\"ota-list\"><div class=\"ota-row is-best\" data-plat=\"booking\" data-price=\"3388\" data-currency=\"TWD\" data-room=\"經濟雙床間- 禁煙\" data-rank=\"0\"><span class=\"ota-name\">Booking.com</span><span class=\"ota-price\">TWD 3,388</span><a class=\"ota-link\" href=\"https://www.booking.com/hotel/jp/yugafu-inn-okinawa.zh-tw.html?checkin=2027-01-26&amp;checkout=2027-01-27&amp;group_adults=2&amp;no_rooms=1&amp;group_children=1&amp;age=11&amp;selected_currency=TWD&amp;lang=zh-tw\" target=\"_blank\" rel=\"noopener\">前往</a></div><div class=\"ota-row\" data-plat=\"agoda\" data-price=\"4048\" data-currency=\"TWD\" data-room=\"Economy Twin for 3 people\" data-rank=\"1\"><span class=\"ota-name\">Agoda</span><span class=\"ota-price\">TWD 4,048</span><a class=\"ota-link\" href=\"https://www.agoda.com/zh-tw/hotel-yugaf-inn-okinawa/hotel/okinawa-main-island-jp.html?checkIn=2027-01-26&amp;los=1&amp;rooms=1&amp;adults=2&amp;children=1&amp;childages=11&amp;currencyCode=TWD\" target=\"_blank\" rel=\"noopener\">前往</a></div><div class=\"ota-row\" data-plat=\"trip\" data-price=\"4080\" data-currency=\"TWD\" data-room=\"經濟雙床房\" data-rank=\"2\"><span class=\"ota-name\">Trip.com (TW站)</span><span class=\"ota-price\">TWD 4,080</span><a class=\"ota-link\" href=\"https://tw.trip.com/hotels/list?flexType=1&amp;cityId=35747&amp;provinceId=11059&amp;districtId=0&amp;countryId=78&amp;searchWord=%E6%B2%96%E7%B9%A9%E9%A4%98%E5%AE%B6%E5%BC%97&amp;searchType=H&amp;optionId=704038&amp;searchValue=31%7C704038*31*704038&amp;checkin=2027-01-26&amp;checkout=2027-01-27&amp;crn=1&amp;adult=2&amp;children=1&amp;ages=11&amp;listFilters=5~1*5*1&amp;curr=TWD&amp;locale=zh-TW\" target=\"_blank\" rel=\"noopener\">前往</a></div></div><div class=\"target-row\"><span class=\"target-label\">🎯 目標價</span><input type=\"number\" class=\"target-input\" min=\"0\" step=\"1\" placeholder=\"未設定\" value=\"4193\"><button type=\"button\" class=\"target-save-btn\">💾 同步</button><span class=\"target-status\"></span></div></div></div></section><section class=\"hotel-card\"><div class=\"date-pill\">2027-01-27 ～ 2027-01-28</div><h2 class=\"hotel-name\">REF沖繩體育館by Vessel酒店集團</h2><div class=\"plans-grid\"><div class=\"plan-box\" data-target-key=\"REF沖繩體育館by Vessel酒店集團||不限早餐（最低價）\" data-current-price=\"3341\"><div class=\"plan-title\">不限早餐（最低價）</div><div class=\"winner-row\"><span class=\"winner-plat\">🏆 Trip.com (TW站) 最低</span></div><div class=\"price-main\">TWD 3,341</div><div class=\"room-sub\">標準房-帶淋浴設施（禁菸）</div><div class=\"meta-sub\">歷史最低：TWD 3,214 <span class=\"badge\">比最低高 TWD 127</span></div><div class=\"ota-list\"><div class=\"ota-row is-best\" data-plat=\"trip\" data-price=\"3341\" data-currency=\"TWD\" data-room=\"標準房-帶淋浴設施（禁菸）\" data-rank=\"0\"><span class=\"ota-name\">Trip.com (TW站)</span><span class=\"ota-price\">TWD 3,341</span><a class=\"ota-link\" href=\"https://tw.trip.com/hotels/list?flexType=1&amp;cityId=35747&amp;provinceId=11059&amp;districtId=0&amp;countryId=78&amp;searchWord=REF%E6%B2%96%E7%B9%A9%E9%AB%94%E8%82%B2%E9%A4%A8by%20Vessel%E9%85%92%E5%BA%97%E9%9B%86%E5%9C%98&amp;searchType=H&amp;optionId=106709440&amp;searchValue=31%7C106709440*31*106709440&amp;checkin=2027-01-27&amp;checkout=2027-01-28&amp;crn=1&amp;adult=2&amp;children=1&amp;ages=11&amp;curr=TWD&amp;locale=zh-TW\" target=\"_blank\" rel=\"noopener\">前往</a></div><div class=\"ota-row\" data-plat=\"booking\" data-price=\"5135\" data-currency=\"TWD\" data-room=\"高級雙床房\" data-rank=\"1\"><span class=\"ota-name\">Booking.com</span><span class=\"ota-price\">TWD 5,135</span><a class=\"ota-link\" href=\"https://www.booking.com/hotel/jp/rehuchong-nawa-arinaby-betuseruhoteruzu.zh-tw.html?checkin=2027-01-27&amp;checkout=2027-01-28&amp;group_adults=2&amp;no_rooms=1&amp;group_children=1&amp;age=11&amp;selected_currency=TWD&amp;lang=zh-tw\" target=\"_blank\" rel=\"noopener\">前往</a></div><div class=\"ota-row\" data-plat=\"agoda\" data-price=\"5166\" data-currency=\"TWD\" data-room=\"客房(兩床) - 有淋浴間/禁菸\" data-rank=\"2\"><span class=\"ota-name\">Agoda</span><span class=\"ota-price\">TWD 5,166</span><a class=\"ota-link\" href=\"https://www.agoda.com/zh-tw/ref-okinawa-arena-by-vessel-hotels/hotel/okinawa-main-island-jp.html?checkIn=2027-01-27&amp;los=1&amp;rooms=1&amp;adults=2&amp;children=1&amp;childages=11&amp;currencyCode=TWD\" target=\"_blank\" rel=\"noopener\">前往</a></div></div><div class=\"target-row\"><span class=\"target-label\">🎯 目標價</span><input type=\"number\" class=\"target-input\" min=\"0\" step=\"1\" placeholder=\"未設定\" value=\"2982\"><button type=\"button\" class=\"target-save-btn\">💾 同步</button><span class=\"target-status\"></span></div></div><div class=\"plan-box\" data-target-key=\"REF沖繩體育館by Vessel酒店集團||含早餐方案\" data-current-price=\"3964\"><div class=\"plan-title\">含早餐方案</div><div class=\"winner-row\"><span class=\"winner-plat\">🏆 Trip.com (TW站) 最低</span></div><div class=\"price-main\">TWD 3,964</div><div class=\"room-sub\">標準房-帶淋浴設施（禁菸）</div><div class=\"meta-sub\">歷史最低：TWD 3,857 <span class=\"badge\">比最低高 TWD 107</span></div><div class=\"ota-list\"><div class=\"ota-row is-best\" data-plat=\"trip\" data-price=\"3964\" data-currency=\"TWD\" data-room=\"標準房-帶淋浴設施（禁菸）\" data-rank=\"0\"><span class=\"ota-name\">Trip.com (TW站)</span><span class=\"ota-price\">TWD 3,964</span><a class=\"ota-link\" href=\"https://tw.trip.com/hotels/list?flexType=1&amp;cityId=35747&amp;provinceId=11059&amp;districtId=0&amp;countryId=78&amp;searchWord=REF%E6%B2%96%E7%B9%A9%E9%AB%94%E8%82%B2%E9%A4%A8by%20Vessel%E9%85%92%E5%BA%97%E9%9B%86%E5%9C%98&amp;searchType=H&amp;optionId=106709440&amp;searchValue=31%7C106709440*31*106709440&amp;checkin=2027-01-27&amp;checkout=2027-01-28&amp;crn=1&amp;adult=2&amp;children=1&amp;ages=11&amp;listFilters=5~1*5*1&amp;curr=TWD&amp;locale=zh-TW\" target=\"_blank\" rel=\"noopener\">前往</a></div><div class=\"ota-row\" data-plat=\"agoda\" data-price=\"5166\" data-currency=\"TWD\" data-room=\"客房(兩床) - 有淋浴間/禁菸\" data-rank=\"1\"><span class=\"ota-name\">Agoda</span><span class=\"ota-price\">TWD 5,166</span><a class=\"ota-link\" href=\"https://www.agoda.com/zh-tw/ref-okinawa-arena-by-vessel-hotels/hotel/okinawa-main-island-jp.html?checkIn=2027-01-27&amp;los=1&amp;rooms=1&amp;adults=2&amp;children=1&amp;childages=11&amp;currencyCode=TWD\" target=\"_blank\" rel=\"noopener\">前往</a></div><div class=\"ota-row\" data-plat=\"booking\" data-price=\"5843\" data-currency=\"TWD\" data-room=\"高級雙床房\" data-rank=\"2\"><span class=\"ota-name\">Booking.com</span><span class=\"ota-price\">TWD 5,843</span><a class=\"ota-link\" href=\"https://www.booking.com/hotel/jp/rehuchong-nawa-arinaby-betuseruhoteruzu.zh-tw.html?checkin=2027-01-27&amp;checkout=2027-01-28&amp;group_adults=2&amp;no_rooms=1&amp;group_children=1&amp;age=11&amp;selected_currency=TWD&amp;lang=zh-tw\" target=\"_blank\" rel=\"noopener\">前往</a></div></div><div class=\"target-row\"><span class=\"target-label\">🎯 目標價</span><input type=\"number\" class=\"target-input\" min=\"0\" step=\"1\" placeholder=\"未設定\" value=\"\"><button type=\"button\" class=\"target-save-btn\">💾 同步</button><span class=\"target-status\"></span></div></div></div></section><section class=\"hotel-card\"><div class=\"date-pill\">2027-01-28 ～ 2027-01-29</div><h2 class=\"hotel-name\">B/C 那霸飯店</h2><div class=\"plans-grid\"><div class=\"plan-box\" data-target-key=\"B/C 那霸飯店||不限早餐（最低價）\" data-current-price=\"2686\"><div class=\"plan-title\">不限早餐（最低價）</div><div class=\"winner-row\"><span class=\"winner-plat\">🏆 Trip.com (TW站) 最低</span></div><div class=\"price-main\">TWD 2,686</div><div class=\"room-sub\">大床房帶梳化床無煙房（不含租車）</div><div class=\"meta-sub\">歷史最低：TWD 2,291 <span class=\"badge\">比最低高 TWD 395</span></div><div class=\"ota-list\"><div class=\"ota-row is-best\" data-plat=\"trip\" data-price=\"2686\" data-currency=\"TWD\" data-room=\"大床房帶梳化床無煙房（不含租車）\" data-rank=\"0\"><span class=\"ota-name\">Trip.com (TW站)</span><span class=\"ota-price\">TWD 2,686</span><a class=\"ota-link\" href=\"https://tw.trip.com/hotels/list?flexType=1&amp;cityId=35747&amp;provinceId=11059&amp;districtId=0&amp;countryId=78&amp;searchWord=B/C%20%E9%82%A3%E9%9C%B8&amp;searchType=H&amp;optionId=120097372&amp;searchValue=31%7C120097372*31*120097372&amp;checkin=2027-01-28&amp;checkout=2027-01-29&amp;crn=1&amp;adult=2&amp;children=1&amp;ages=11&amp;curr=TWD&amp;locale=zh-TW\" target=\"_blank\" rel=\"noopener\">前往</a></div><div class=\"ota-row\" data-plat=\"agoda\" data-price=\"3096\" data-currency=\"TWD\" data-room=\"客房(大床+沙發床) - 無租車服務\" data-rank=\"1\"><span class=\"ota-name\">Agoda</span><span class=\"ota-price\">TWD 3,096</span><a class=\"ota-link\" href=\"https://www.agoda.com/zh-tw/b-c-hotel/hotel/okinawa-main-island-jp.html?checkIn=2027-01-28&amp;los=1&amp;rooms=1&amp;adults=2&amp;children=1&amp;childages=11&amp;currencyCode=TWD\" target=\"_blank\" rel=\"noopener\">前往</a></div></div><div class=\"target-row\"><span class=\"target-label\">🎯 目標價</span><input type=\"number\" class=\"target-input\" min=\"0\" step=\"1\" placeholder=\"未設定\" value=\"2066\"><button type=\"button\" class=\"target-save-btn\">💾 同步</button><span class=\"target-status\"></span></div></div><div class=\"plan-box\" data-target-key=\"B/C 那霸飯店||含早餐方案\" data-current-price=\"2686\"><div class=\"plan-title\">含早餐方案</div><div class=\"winner-row\"><span class=\"winner-plat\">🏆 Trip.com (TW站) 最低</span></div><div class=\"price-main\">TWD 2,686</div><div class=\"room-sub\">大床房帶梳化床無煙房（不含租車）</div><div class=\"meta-sub\">歷史最低：TWD 2,291 <span class=\"badge\">比最低高 TWD 395</span></div><div class=\"ota-list\"><div class=\"ota-row is-best\" data-plat=\"trip\" data-price=\"2686\" data-currency=\"TWD\" data-room=\"大床房帶梳化床無煙房（不含租車）\" data-rank=\"0\"><span class=\"ota-name\">Trip.com (TW站)</span><span class=\"ota-price\">TWD 2,686</span><a class=\"ota-link\" href=\"https://tw.trip.com/hotels/list?flexType=1&amp;cityId=35747&amp;provinceId=11059&amp;districtId=0&amp;countryId=78&amp;searchWord=B/C%20%E9%82%A3%E9%9C%B8&amp;searchType=H&amp;optionId=120097372&amp;searchValue=31%7C120097372*31*120097372&amp;checkin=2027-01-28&amp;checkout=2027-01-29&amp;crn=1&amp;adult=2&amp;children=1&amp;ages=11&amp;listFilters=5~1*5*1&amp;curr=TWD&amp;locale=zh-TW\" target=\"_blank\" rel=\"noopener\">前往</a></div><div class=\"ota-row\" data-plat=\"agoda\" data-price=\"4282\" data-currency=\"TWD\" data-room=\"加大雙人床房\" data-rank=\"1\"><span class=\"ota-name\">Agoda</span><span class=\"ota-price\">TWD 4,282</span><a class=\"ota-link\" href=\"https://www.agoda.com/zh-tw/b-c-hotel/hotel/okinawa-main-island-jp.html?checkIn=2027-01-28&amp;los=1&amp;rooms=1&amp;adults=2&amp;children=1&amp;childages=11&amp;currencyCode=TWD\" target=\"_blank\" rel=\"noopener\">前往</a></div></div><div class=\"target-row\"><span class=\"target-label\">🎯 目標價</span><input type=\"number\" class=\"target-input\" min=\"0\" step=\"1\" placeholder=\"未設定\" value=\"2066\"><button type=\"button\" class=\"target-save-btn\">💾 同步</button><span class=\"target-status\"></span></div></div></div></section><section class=\"hotel-card\"><div class=\"date-pill\">2027-01-29 ～ 2027-01-30</div><h2 class=\"hotel-name\">艾斯汀納特飯店</h2><div class=\"plans-grid\"><div class=\"plan-box\" data-target-key=\"艾斯汀納特飯店||不限早餐（最低價）\" data-current-price=\"2758\"><div class=\"plan-title\">不限早餐（最低價）</div><div class=\"winner-row\"><span class=\"winner-plat\">🏆 Agoda 最低</span></div><div class=\"price-main\">TWD 2,758</div><div class=\"room-sub\">劇院房(兩床)</div><div class=\"meta-sub\">歷史最低：TWD 1,951 <span class=\"badge\">比最低高 TWD 807</span></div><div class=\"ota-list\"><div class=\"ota-row is-best\" data-plat=\"agoda\" data-price=\"2758\" data-currency=\"TWD\" data-room=\"劇院房(兩床)\" data-rank=\"0\"><span class=\"ota-name\">Agoda</span><span class=\"ota-price\">TWD 2,758</span><a class=\"ota-link\" href=\"https://www.agoda.com/zh-tw/estinate-hotel/hotel/okinawa-main-island-jp.html?checkIn=2027-01-29&amp;los=1&amp;rooms=1&amp;adults=2&amp;children=1&amp;childages=11&amp;currencyCode=TWD\" target=\"_blank\" rel=\"noopener\">前往</a></div><div class=\"ota-row\" data-plat=\"booking\" data-price=\"3382\" data-currency=\"TWD\" data-room=\"沖繩現代雙人房\" data-rank=\"1\"><span class=\"ota-name\">Booking.com</span><span class=\"ota-price\">TWD 3,382</span><a class=\"ota-link\" href=\"https://www.booking.com/hotel/jp/estination.zh-tw.html?checkin=2027-01-29&amp;checkout=2027-01-30&amp;group_adults=2&amp;no_rooms=1&amp;group_children=1&amp;age=11&amp;selected_currency=TWD&amp;lang=zh-tw\" target=\"_blank\" rel=\"noopener\">前往</a></div><div class=\"ota-row\" data-plat=\"trip\" data-price=\"3707\" data-currency=\"TWD\" data-room=\"沖繩現代雙人床房\" data-rank=\"2\"><span class=\"ota-name\">Trip.com (TW站)</span><span class=\"ota-price\">TWD 3,707</span><a class=\"ota-link\" href=\"https://tw.trip.com/hotels/list?flexType=1&amp;cityId=35747&amp;provinceId=11059&amp;districtId=0&amp;countryId=78&amp;searchWord=%E8%89%BE%E6%96%AF%E6%B1%80%E7%B4%8D%E7%89%B9&amp;searchType=H&amp;optionId=2845951&amp;searchValue=31%7C2845951*31*2845951&amp;checkin=2027-01-29&amp;checkout=2027-01-30&amp;crn=1&amp;adult=2&amp;children=1&amp;ages=11&amp;curr=TWD&amp;locale=zh-TW\" target=\"_blank\" rel=\"noopener\">前往</a></div></div><div class=\"target-row\"><span class=\"target-label\">🎯 目標價</span><input type=\"number\" class=\"target-input\" min=\"0\" step=\"1\" placeholder=\"未設定\" value=\"1957\"><button type=\"button\" class=\"target-save-btn\">💾 同步</button><span class=\"target-status\"></span></div></div><div class=\"plan-box\" data-target-key=\"艾斯汀納特飯店||含早餐方案\" data-current-price=\"3382\"><div class=\"plan-title\">含早餐方案</div><div class=\"winner-row\"><span class=\"winner-plat\">🏆 Booking.com 最低</span></div><div class=\"price-main\">TWD 3,382</div><div class=\"room-sub\">沖繩現代雙人房</div><div class=\"meta-sub\">歷史最低：TWD 2,415 <span class=\"badge\">比最低高 TWD 967</span></div><div class=\"ota-list\"><div class=\"ota-row is-best\" data-plat=\"booking\" data-price=\"3382\" data-currency=\"TWD\" data-room=\"沖繩現代雙人房\" data-rank=\"0\"><span class=\"ota-name\">Booking.com</span><span class=\"ota-price\">TWD 3,382</span><a class=\"ota-link\" href=\"https://www.booking.com/hotel/jp/estination.zh-tw.html?checkin=2027-01-29&amp;checkout=2027-01-30&amp;group_adults=2&amp;no_rooms=1&amp;group_children=1&amp;age=11&amp;selected_currency=TWD&amp;lang=zh-tw\" target=\"_blank\" rel=\"noopener\">前往</a></div><div class=\"ota-row\" data-plat=\"agoda\" data-price=\"3714\" data-currency=\"TWD\" data-room=\"劇院房(兩床)\" data-rank=\"1\"><span class=\"ota-name\">Agoda</span><span class=\"ota-price\">TWD 3,714</span><a class=\"ota-link\" href=\"https://www.agoda.com/zh-tw/estinate-hotel/hotel/okinawa-main-island-jp.html?checkIn=2027-01-29&amp;los=1&amp;rooms=1&amp;adults=2&amp;children=1&amp;childages=11&amp;currencyCode=TWD\" target=\"_blank\" rel=\"noopener\">前往</a></div><div class=\"ota-row\" data-plat=\"trip\" data-price=\"3968\" data-currency=\"TWD\" data-room=\"沖繩現代雙人床房\" data-rank=\"2\"><span class=\"ota-name\">Trip.com (TW站)</span><span class=\"ota-price\">TWD 3,968</span><a class=\"ota-link\" href=\"https://tw.trip.com/hotels/list?flexType=1&amp;cityId=35747&amp;provinceId=11059&amp;districtId=0&amp;countryId=78&amp;searchWord=%E8%89%BE%E6%96%AF%E6%B1%80%E7%B4%8D%E7%89%B9&amp;searchType=H&amp;optionId=2845951&amp;searchValue=31%7C2845951*31*2845951&amp;checkin=2027-01-29&amp;checkout=2027-01-30&amp;crn=1&amp;adult=2&amp;children=1&amp;ages=11&amp;listFilters=5~1*5*1&amp;curr=TWD&amp;locale=zh-TW\" target=\"_blank\" rel=\"noopener\">前往</a></div></div><div class=\"target-row\"><span class=\"target-label\">🎯 目標價</span><input type=\"number\" class=\"target-input\" min=\"0\" step=\"1\" placeholder=\"未設定\" value=\"\"><button type=\"button\" class=\"target-save-btn\">💾 同步</button><span class=\"target-status\"></span></div></div></div></section>",
   "chart_payload": {
     "labels": [
       "11-17 16:57",
@@ -62,7 +62,8 @@
       "12-08 08:01",
       "12-08 20:01",
       "12-09 08:01",
-      "12-09 20:02"
+      "12-09 20:02",
+      "12-10 08:01"
     ],
     "hotels": [
       "B/C 那霸飯店",
@@ -131,7 +132,8 @@
             2647.0,
             2643.0,
             2643.0,
-            2647.0
+            2647.0,
+            2686.0
           ]
         },
         {
@@ -193,7 +195,8 @@
             3351.0,
             3346.0,
             3341.0,
-            3337.0
+            3337.0,
+            3341.0
           ]
         },
         {
@@ -255,7 +258,8 @@
             2659.0,
             2659.0,
             2597.0,
-            2655.0
+            2655.0,
+            2650.0
           ]
         },
         {
@@ -317,7 +321,8 @@
             3075.0,
             3075.0,
             3206.0,
-            3388.0
+            3388.0,
+            3382.0
           ]
         }
       ],
@@ -382,7 +387,8 @@
               3106.0,
               3106.0,
               3102.0,
-              3102.0
+              3102.0,
+              3096.0
             ]
           },
           {
@@ -444,7 +450,8 @@
               2647.0,
               2643.0,
               2643.0,
-              2647.0
+              2647.0,
+              2686.0
             ]
           }
         ],
@@ -508,7 +515,8 @@
               6392.0,
               6392.0,
               6382.0,
-              5176.0
+              5176.0,
+              5166.0
             ]
           },
           {
@@ -570,7 +578,8 @@
               5152.0,
               5152.0,
               7001.0,
-              5144.0
+              5144.0,
+              5135.0
             ]
           },
           {
@@ -632,7 +641,8 @@
               3351.0,
               3346.0,
               3341.0,
-              3337.0
+              3337.0,
+              3341.0
             ]
           }
         ],
@@ -696,7 +706,8 @@
               2920.0,
               2936.0,
               2931.0,
-              2931.0
+              2931.0,
+              2926.0
             ]
           },
           {
@@ -758,7 +769,8 @@
               2659.0,
               2659.0,
               2597.0,
-              2655.0
+              2655.0,
+              2650.0
             ]
           },
           {
@@ -820,7 +832,8 @@
               2939.0,
               2934.0,
               2930.0,
-              2926.0
+              2926.0,
+              2930.0
             ]
           }
         ],
@@ -842,6 +855,7 @@
               3050.0,
               2758.0,
               2758.0,
+              null,
               null,
               null,
               null,
@@ -946,7 +960,8 @@
               3075.0,
               3075.0,
               3263.0,
-              3388.0
+              3388.0,
+              3382.0
             ]
           },
           {
@@ -1008,7 +1023,8 @@
               3182.0,
               3211.0,
               3206.0,
-              3502.0
+              3502.0,
+              3707.0
             ]
           }
         ]
@@ -1075,7 +1091,8 @@
             2647.0,
             2643.0,
             2643.0,
-            2647.0
+            2647.0,
+            2686.0
           ]
         },
         {
@@ -1137,7 +1154,8 @@
             4022.0,
             4015.0,
             4009.0,
-            3959.0
+            3959.0,
+            3964.0
           ]
         },
         {
@@ -1199,7 +1217,8 @@
             3400.0,
             3400.0,
             3618.0,
-            3395.0
+            3395.0,
+            3388.0
           ]
         },
         {
@@ -1261,7 +1280,8 @@
             3075.0,
             3075.0,
             3263.0,
-            3388.0
+            3388.0,
+            3382.0
           ]
         }
       ],
@@ -1326,7 +1346,8 @@
               4297.0,
               4297.0,
               4290.0,
-              4290.0
+              4290.0,
+              4282.0
             ]
           },
           {
@@ -1388,7 +1409,8 @@
               2647.0,
               2643.0,
               2643.0,
-              2647.0
+              2647.0,
+              2686.0
             ]
           }
         ],
@@ -1452,7 +1474,8 @@
               6397.0,
               6392.0,
               6381.0,
-              5176.0
+              5176.0,
+              5166.0
             ]
           },
           {
@@ -1514,7 +1537,8 @@
               5863.0,
               5863.0,
               8274.0,
-              5854.0
+              5854.0,
+              5843.0
             ]
           },
           {
@@ -1576,7 +1600,8 @@
               4022.0,
               4015.0,
               4009.0,
-              3959.0
+              3959.0,
+              3964.0
             ]
           }
         ],
@@ -1640,7 +1665,8 @@
               4044.0,
               4054.0,
               4054.0,
-              4044.0
+              4044.0,
+              4048.0
             ]
           },
           {
@@ -1702,7 +1728,8 @@
               3400.0,
               3400.0,
               3618.0,
-              3395.0
+              3395.0,
+              3388.0
             ]
           },
           {
@@ -1764,7 +1791,8 @@
               4093.0,
               4086.0,
               4081.0,
-              4076.0
+              4076.0,
+              4080.0
             ]
           }
         ],
@@ -1804,6 +1832,7 @@
               null,
               null,
               3714.0,
+              null,
               null,
               null,
               null,
@@ -1890,7 +1919,8 @@
               3075.0,
               3075.0,
               3263.0,
-              3388.0
+              3388.0,
+              3382.0
             ]
           },
           {
@@ -1952,7 +1982,8 @@
               3740.0,
               3774.0,
               3769.0,
-              3964.0
+              3964.0,
+              3968.0
             ]
           }
         ]
@@ -2018,7 +2049,8 @@
           2647.0,
           2643.0,
           2643.0,
-          2647.0
+          2647.0,
+          2686.0
         ]
       },
       {
@@ -2080,7 +2112,8 @@
           3351.0,
           3346.0,
           3341.0,
-          3337.0
+          3337.0,
+          3341.0
         ]
       },
       {
@@ -2142,7 +2175,8 @@
           2659.0,
           2659.0,
           2597.0,
-          2655.0
+          2655.0,
+          2650.0
         ]
       },
       {
@@ -2204,7 +2238,8 @@
           3075.0,
           3075.0,
           3206.0,
-          3388.0
+          3388.0,
+          3382.0
         ]
       }
     ],
@@ -2269,7 +2304,8 @@
             3106.0,
             3106.0,
             3102.0,
-            3102.0
+            3102.0,
+            3096.0
           ]
         },
         {
@@ -2331,7 +2367,8 @@
             2647.0,
             2643.0,
             2643.0,
-            2647.0
+            2647.0,
+            2686.0
           ]
         }
       ],
@@ -2395,7 +2432,8 @@
             6392.0,
             6392.0,
             6382.0,
-            5176.0
+            5176.0,
+            5166.0
           ]
         },
         {
@@ -2457,7 +2495,8 @@
             5152.0,
             5152.0,
             7001.0,
-            5144.0
+            5144.0,
+            5135.0
           ]
         },
         {
@@ -2519,7 +2558,8 @@
             3351.0,
             3346.0,
             3341.0,
-            3337.0
+            3337.0,
+            3341.0
           ]
         }
       ],
@@ -2583,7 +2623,8 @@
             2920.0,
             2936.0,
             2931.0,
-            2931.0
+            2931.0,
+            2926.0
           ]
         },
         {
@@ -2645,7 +2686,8 @@
             2659.0,
             2659.0,
             2597.0,
-            2655.0
+            2655.0,
+            2650.0
           ]
         },
         {
@@ -2707,7 +2749,8 @@
             2939.0,
             2934.0,
             2930.0,
-            2926.0
+            2926.0,
+            2930.0
           ]
         }
       ],
@@ -2729,6 +2772,7 @@
             3050.0,
             2758.0,
             2758.0,
+            null,
             null,
             null,
             null,
@@ -2833,7 +2877,8 @@
             3075.0,
             3075.0,
             3263.0,
-            3388.0
+            3388.0,
+            3382.0
           ]
         },
         {
@@ -2895,7 +2940,8 @@
             3182.0,
             3211.0,
             3206.0,
-            3502.0
+            3502.0,
+            3707.0
           ]
         }
       ]
