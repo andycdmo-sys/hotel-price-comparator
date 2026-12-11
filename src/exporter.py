@@ -1280,7 +1280,7 @@ def export_to_html(
   </div>
   <script>
     const CHART_DATA = {chart_json};
-    const CLOUD_SYNC_URL = "https://script.google.com/macros/s/AKfycbztzmxWteIkVBG6yTGp_cSiJr9fnaOqYSnspyv4GuoGmUcAGPi_gMiGT4_iKqqfK9uH/exec";
+    const CLOUD_SYNC_URL = "https://hotel-price-cron.andycdmo.workers.dev";
     const PALETTE = ["#2563eb", "#059669", "#d97706", "#7c3aed", "#0891b2", "#db2777"];
     let activeChartData = CHART_DATA;
     let activeHotelKey = "__all__";
